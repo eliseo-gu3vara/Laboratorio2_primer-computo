@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.event-card {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#card1 { background-color: #a2d2ff; }
+#card2 { background-color: #ffafcc; }
+#card3 { background-color: #ffc8dd; }
+#card4 { background-color: #bde0fe; }
+#card5 { background-color: #cdb4db; }
+#card6 { background-color: #ffdab9; }
+#card7 { background-color: #e2f0cb; }
+#card8 { background-color: #ff9aa2; }
+
+input { padding: 5px; border-radius: 5px; border: 1px solid #999; }
